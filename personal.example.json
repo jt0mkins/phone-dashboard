@@ -1,0 +1,14 @@
+{
+  "_note": "Template for the Edit button on the Home screen (screen 5, the last one). Paste your real version there: it is stored only on the phone. Don't save your real data in this repo.",
+  "reminders": [
+    { "name": "Rubbish out", "start": "2026-11-30", "every": 1, "unit": "week" },
+    { "name": "Recycling out", "start": "2026-12-07", "every": 2, "unit": "week" },
+    { "name": "Rent", "start": "2026-12-04", "every": 1, "unit": "week", "note": "$650" },
+    { "name": "Power bill", "start": "2026-12-20", "every": 1, "unit": "month", "leadDays": 3 },
+    { "name": "Car WOF", "start": "2027-04-10", "leadDays": 7 }
+  ],
+  "birthdays": [
+    { "name": "Sam", "date": "1990-03-21" },
+    { "name": "Alex", "date": "07-04" }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "_note": "Copy to public/config.json to customise. This file is served publicly: put NOTHING personal here (no home address, birthdays, bills). Personal items come later via the private Apps Script or the phone's setup screen.",
+  "location": {
+    "name": "Christchurch",
+    "latitude": -43.5321,
+    "longitude": 172.6362,
+    "timezone": "Pacific/Auckland",
+    "useDevice": true
+  },
+  "clock24h": true,
+  "night": {
+    "start": "22:00",
+    "end": "06:30",
+    "peekSeconds": 30,
+    "brightness": { "day": 120, "night": 2 }
+  },
+  "weather": {
+    "refreshMinutes": 15,
+    "lookaheadHours": 12,
+    "rainProbability": 50,
+    "rainMm": 0.5,
+    "gustKmh": 60
+  },
+  "events": [
+    { "name": "Triathlon", "date": "2026-12-13" }
+  ],
+  "returnToMainSeconds": 60,
+  "wear": {
+    "hours": 10,
+    "layers": [
+      { "belowFeels": 7, "item": "Warm coat" },
+      { "belowFeels": 12, "item": "Jacket" },
+      { "belowFeels": 16, "item": "Jumper" },
+      { "belowFeels": 99, "item": "T-shirt" }
+    ],
+    "shortsAboveFeels": 20,
+    "umbrellaMaxGustKmh": 40,
+    "sunglassesUv": 6
+  },
+  "activities": {
+    "_note": "Any threshold left out is not checked. Swim is a comfort guide, NOT a safety check. Sea data is a ~8 km model grid, so waves near a sheltered beach read high.",
+    "minHours": 1,
+    "swimSpot": { "name": "Oriental Bay", "latitude": -41.2905, "longitude": 174.793 },
+    "ride": { "minFeelsC": 4, "maxFeelsC": 30, "maxRainProb": 40, "maxWindKmh": 35, "maxGustKmh": 50 },
+    "run": { "minFeelsC": 0, "maxFeelsC": 25, "maxRainProb": 60, "maxGustKmh": 70 },
+    "swim": { "minFeelsC": 14, "maxRainProb": 50, "maxGustKmh": 40, "minWaterC": 15, "maxWaveM": 1.0 }
+  },
+  "pomodoro": {
+    "focusMin": 25,
+    "shortBreakMin": 5,
+    "longBreakMin": 15,
+    "longEvery": 4,
+    "autoStart": true,
+    "sound": true
+  },
+  "todo": { "maxItems": 3 },
+  "reminders": { "showDays": 14 },
+  "birthdays": { "showDays": 60, "leadDays": 1 },
+  "cafes": [
+    { "name": "Example Cafe One", "area": "Te Aro", "note": "Replace these with your own list" },
+    { "name": "Example Cafe Two", "area": "Newtown" },
+    { "name": "Example Cafe Three", "area": "Petone", "note": "Good for a weekend ride" }
+  ],
+  "spotify": { "clientId": "" },
+  "quakes": { "radiusKm": 300, "days": 7 },
+  "aurora": {
+    "_note": "Kp needed to see aurora from here. Canterbury: ~5 on a phone camera, ~6.5 by eye. Southland/Otago: about 1 lower.",
+    "cameraKp": 5,
+    "eyeKp": 6.5,
+    "maxCloud": 70
+  }
+}

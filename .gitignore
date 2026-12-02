@@ -1,0 +1,10 @@
+node_modules/
+dist/
+
+# Real config and secrets never go in git. See public/config.example.json.
+public/config.json
+personal.json
+.env
+.env.*
+*.local
+*.local.*

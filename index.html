@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en-NZ">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no" />
+    <meta name="theme-color" content="#000000" />
+    <meta name="color-scheme" content="dark" />
+    <link rel="manifest" href="manifest.webmanifest" />
+    <link rel="icon" type="image/png" href="icons/icon-192.png" />
+    <link rel="apple-touch-icon" href="icons/apple-touch-icon.png" />
+    <title>Dashboard</title>
+  </head>
+  <body>
+    <div id="app">
+      <div class="screens" id="screens">
+        <section class="screen screen-main">
+          <div id="clock"></div>
+          <div id="weather"></div>
+          <div class="bottom">
+            <div id="countdown"></div>
+            <div id="sun"></div>
+            <div id="uv"></div>
+          </div>
+        </section>
+        <section class="screen screen-today">
+          <div id="calendar"></div>
+          <div id="email"></div>
+          <div id="shopping"></div>
+        </section>
+        <section class="screen screen-out">
+          <div id="wear"></div>
+          <div id="activity"></div>
+        </section>
+        <section class="screen screen-focus">
+          <div id="todo"></div>
+          <div id="pomodoro"></div>
+        </section>
+        <section class="screen screen-music">
+          <div id="music"></div>
+        </section>
+        <section class="screen screen-home">
+          <div id="reminders"></div>
+          <div id="birthdays"></div>
+          <div id="cafe"></div>
+        </section>
+        <section class="screen screen-sky">
+          <div id="quakes"></div>
+          <div id="aurora"></div>
+        </section>
+      </div>
+    </div>
+    <div class="dots" id="dots"></div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
