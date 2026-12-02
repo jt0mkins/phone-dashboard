@@ -3,11 +3,27 @@
 An always-on pixel-art / 8-bit dashboard for a Galaxy A24 in landscape. Vite + TypeScript, no framework.
 Fonts (bundled, work offline): Press Start 2P and VT323, both SIL Open Font License.
 
-## Run
+**Live:** <https://jt0mkins.github.io/phone-dashboard/>
+
+## Install on the phone
+1. Open the live link in **Chrome** on the phone.
+2. Menu (⋮) → **Install app** (or **Add to Home screen** → Install).
+3. Open it from the new pixel-huntaway icon: it runs full-screen in landscape and starts even with no Wi-Fi.
+
+Updates: push to `main` and GitHub Actions rebuilds and publishes the site (about a minute).
+The app picks up the new version the next time it's opened with a connection.
+For kiosk use, Fully Kiosk Browser can use the live link as its start URL instead.
+
+Note: everything the app stores on the phone (to-dos, reminders, keys, Spotify login) belongs to
+the address `jt0mkins.github.io`, which your other GitHub Pages sites share. Don't add third-party
+scripts to those sites.
+
+## Run locally
 ```
 npm install
 npm run dev        # serves HTTPS on your LAN; open the "Network" URL on the phone
 npm run build      # production build in dist/
+node scripts/make-icons.mjs   # regenerate the app icons
 ```
 
 ## Config
